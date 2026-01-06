@@ -1,0 +1,39 @@
+<style>
+  /* Bingkai Luar (Jendela Tampilan di layar kamu) */
+  .jendela-game {
+    width: 100%;       
+    max-width: 950px;  
+    height: 600px;     /* Ini tinggi jendela yang akan muncul di web kamu */
+    overflow: hidden;  /* Memotong bagian header yang digeser ke atas */
+    position: relative;
+    border: 5px solid #334155;
+    border-radius: 25px;
+    margin: 20px auto;
+    background: #000;
+  }
+
+  /* Pengaturan Potongan di Dalam */
+  .jendela-game iframe {
+    position: absolute;
+    
+    /* GESER KE BAWAH: */
+    /* -400px artinya kita membuang 400 pixel bagian atas website asli */
+    top: -230px;    
+    left: 0px;      
+    
+    /* UKURAN SESUAI PERMINTAANMU: */
+    width: 100%; 
+    height: 1000px; /* Sesuai link embed yang kamu berikan */
+  }
+</style>
+
+<div class="jendela-game">
+  <iframe 
+    style="border:1px #FFFFFF none" 
+    src="https://www.universeandmore.com/crack-the-circuit/" 
+    title="iFrame" 
+    scrolling="no" 
+    frameborder="no" 
+    allow="fullscreen">
+  </iframe>
+</div>
